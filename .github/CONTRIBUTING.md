@@ -19,7 +19,7 @@ Avoid duplicate issues. If an existing issue covers the same request, add a cons
 
 ## Keep discussions constructive
 
-Disagreement about technical direction is welcome when it is specific and respectful. Focus on observable behavior, user needs, and trade-offs. Personal attacks, harassment, discrimination, and dismissive or hostile language are not acceptable. See the [Code of Conduct](CODE_OF_CONDUCT.md).
+Disagreement about technical direction is welcome when it is specific and respectful. Focus on observable behavior, user needs, and trade-offs. Personal attacks, harassment, discrimination, and dismissive or hostile language are not acceptable. See the [Code of Conduct](../CODE_OF_CONDUCT.md).
 
 ## Follow-up information
 
