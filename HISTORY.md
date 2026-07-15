@@ -10,6 +10,8 @@
 - Added Issue Form configuration that disables blank issues and points users to security, website, documentation, and discussions resources.
 - Added contribution, support, security, community, and issue-guideline documentation.
 - Added `TASKS.md` as the repository setup source of truth.
+- Published the public GitHub repository at `https://github.com/LeonSpors/revus-issues`.
+- Added the recommended issue labels with descriptions for type, triage, status, and common areas.
 
 ### Changed
 

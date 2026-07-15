@@ -151,10 +151,10 @@ Maintain a source of truth for setup work and a human-readable history separate 
 
 ### REPO-004 — Publish the public GitHub repository and recommended labels
 
-**Status:** Planned  
+**Status:** Completed  
 **Priority:** High  
 **Dependencies:** DOC-003  
-**Related files:** `TASKS.md`, `HISTORY.md`
+**Related files:** `TASKS.md`, `HISTORY.md`, `.github/ISSUE_TEMPLATE/config.yml`
 
 Create `LeonSpors/revus-issues` as a public repository, push the validated `main` branch, and create the recommended labels when GitHub access is available.
 
@@ -164,3 +164,5 @@ Create `LeonSpors/revus-issues` as a public repository, push the validated `main
 - The local `main` branch is pushed and tracks the remote.
 - The recommended labels exist with clear descriptions.
 - Publication is recorded in `TASKS.md`, `HISTORY.md`, and a Git commit.
+
+**Completed:** 2026-07-15
