@@ -1,0 +1,77 @@
+name: Feature request
+description: Propose a feature that would help with a real problem or workflow
+title: "[Feature]: "
+labels:
+  - enhancement
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea. Please focus on the user problem and desired outcome, and remove sensitive information before submitting.
+
+  - type: textarea
+    id: problem-or-use-case
+    attributes:
+      label: Problem or use case
+      description: What problem would this solve, and who would benefit?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed solution
+      description: Describe the behavior or capability you would like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternative-solutions
+    attributes:
+      label: Alternative solutions
+      description: What other approaches, workarounds, or tools have you considered?
+
+  - type: textarea
+    id: expected-benefit
+    attributes:
+      label: Expected benefit
+      description: How would this improve the workflow or experience?
+    validations:
+      required: true
+
+  - type: textarea
+    id: relevant-git-workflow
+    attributes:
+      label: Relevant Git workflow
+      description: Describe the Git task or workflow where this request would be used.
+      placeholder: e.g. reviewing a branch, resolving conflicts, or managing remotes
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Screenshots, mockups, or examples
+      description: Add visual references or links to examples when useful. Remove private URLs and other sensitive information.
+
+  - type: dropdown
+    id: testing-help
+    attributes:
+      label: Will you help test this feature?
+      options:
+        - Yes
+        - Maybe, depending on timing
+        - No
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for a similar request.
+          required: true
+        - label: I removed credentials, tokens, private URLs, personal contact details, and proprietary code.
+          required: true

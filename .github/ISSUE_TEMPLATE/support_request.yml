@@ -1,0 +1,74 @@
+name: Support request
+description: Ask a question about using Revus
+title: "[Support]: "
+labels:
+  - support
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is for usage questions and troubleshooting. Do not use public GitHub Issues to report security vulnerabilities; see [SECURITY.md](../../SECURITY.md) for private reporting guidance.
+
+  - type: input
+    id: revus-version
+    attributes:
+      label: Revus version
+      description: Which Revus version or build are you using?
+      placeholder: e.g. 1.2.3
+    validations:
+      required: true
+
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating system
+      description: Include the operating system and version where possible.
+      placeholder: e.g. Windows 11 24H2
+    validations:
+      required: true
+
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to achieve?
+      description: Describe the task or workflow in your own words.
+    validations:
+      required: true
+
+  - type: textarea
+    id: attempted-solutions
+    attributes:
+      label: What have you already tried?
+      description: Include commands, settings, or steps that are relevant, without credentials or other sensitive information.
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or relevant logs
+      description: Add screenshots or sanitized logs when they help explain the question.
+      render: text
+
+  - type: dropdown
+    id: relates-to
+    attributes:
+      label: Is the question about Git or Revus?
+      options:
+        - Revus usage
+        - Git behavior
+        - Both Git and Revus
+        - Unsure
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and discussions for an answer.
+          required: true
+        - label: I removed credentials, tokens, private URLs, personal contact details, and proprietary code.
+          required: true

@@ -1,0 +1,159 @@
+name: Bug report
+description: Report a reproducible problem with Revus
+title: "[Bug]: "
+labels:
+  - bug
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a problem. Please do not include credentials, tokens, private repository URLs, email addresses, usernames, or proprietary code.
+
+  - type: input
+    id: revus-version
+    attributes:
+      label: Revus version
+      description: Which Revus version or build is affected?
+      placeholder: e.g. 1.2.3
+    validations:
+      required: true
+
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating system
+      description: Which operating system is affected?
+      placeholder: e.g. Windows, macOS, or Linux
+    validations:
+      required: true
+
+  - type: input
+    id: operating-system-version
+    attributes:
+      label: Operating system version
+      description: Include the OS version or release where possible.
+      placeholder: e.g. Windows 11 24H2
+    validations:
+      required: true
+
+  - type: dropdown
+    id: installation-method
+    attributes:
+      label: Installation method
+      options:
+        - Official download
+        - Package manager
+        - Preview or beta build
+        - Built from source
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: repository-hosting-provider
+    attributes:
+      label: Repository hosting provider
+      description: If relevant, identify the provider involved in the workflow.
+      placeholder: e.g. GitHub, GitLab, Bitbucket, self-hosted, or Not applicable
+
+  - type: input
+    id: git-version
+    attributes:
+      label: Git version
+      description: Run `git --version` and paste the result when possible.
+      placeholder: e.g. git version 2.45.0
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem-description
+    attributes:
+      label: Description of the problem
+      description: What happened, and where in Revus did it happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the smallest reliable sequence of steps that demonstrates the problem.
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: Actual behavior
+      description: What happened instead? Include any visible error message.
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots-or-recordings
+    attributes:
+      label: Screenshots or recordings
+      description: Add visual evidence when it helps explain the problem. Remove sensitive information first.
+
+  - type: textarea
+    id: relevant-logs
+    attributes:
+      label: Relevant logs
+      description: Paste relevant logs inside a code block after removing credentials, tokens, private URLs, and other sensitive information.
+      render: text
+
+  - type: dropdown
+    id: reproducible
+    attributes:
+      label: Is the issue reproducible?
+      options:
+        - Yes, every time
+        - Yes, intermittently
+        - No
+        - Unsure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: latest-version-tested
+    attributes:
+      label: Have you tested the latest version?
+      options:
+        - Yes
+        - No
+        - I cannot update in this environment
+        - Unsure which version is latest
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add related links, workarounds, or any other context that may help investigation.
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Before submitting
+      description: Please confirm each item.
+      options:
+        - label: I searched existing issues for duplicates.
+          required: true
+        - label: I removed credentials, tokens, private URLs, personal contact details, and proprietary code.
+          required: true
+        - label: I tested a supported or current version where possible.
+          required: true
