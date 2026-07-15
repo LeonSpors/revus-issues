@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Report a security vulnerability
-    url: https://github.com/Revus/revus-issues/security/policy
+    url: https://github.com/LeonSpors/revus-issues/security/policy
     about: Please use the private reporting instructions in the security policy. Do not post vulnerabilities publicly.
   - name: Revus website
     url: https://revus.org
@@ -10,5 +10,5 @@ contact_links:
     url: https://docs.revus.org
     about: Read the Revus documentation for usage guidance.
   - name: Community discussions
-    url: https://github.com/Revus/revus-issues/discussions
+    url: https://github.com/LeonSpors/revus-issues/discussions
     about: Use discussions for open-ended conversation when discussions are enabled.

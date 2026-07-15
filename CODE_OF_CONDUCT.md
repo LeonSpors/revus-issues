@@ -20,4 +20,4 @@ Maintainers may edit or remove content, close or lock conversations, restrict pa
 
 ## Reporting a concern
 
-If you experience or witness inappropriate behavior, contact the maintainers privately through the [Revus GitHub organization page](https://github.com/Revus). Do not include security vulnerability details in a public issue; use the process in [SECURITY.md](SECURITY.md) instead.
+If you experience or witness inappropriate behavior, contact the maintainers privately through [Leon Spors on GitHub](https://github.com/LeonSpors). Do not include security vulnerability details in a public issue; use the process in [SECURITY.md](SECURITY.md) instead.

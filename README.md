@@ -9,7 +9,6 @@ The Revus application source code is maintained separately in a private reposito
 - [Revus website](https://revus.org)
 - [Documentation](https://docs.revus.org)
 - [Download page](https://revus.org/download)
-- [Revus GitHub organization](https://github.com/Revus) *(placeholder until the final organization URL is confirmed)*
 
 ## What belongs here
 
@@ -22,12 +21,12 @@ Please use this tracker to:
 - Share general product feedback
 - Review known issues and planned improvements as they are recorded
 
-Before opening an issue, [search existing issues](https://github.com/Revus/revus-issues/issues) and choose the most relevant form:
+Before opening an issue, [search existing issues](https://github.com/LeonSpors/revus-issues/issues) and choose the most relevant form:
 
-- [Report a bug](https://github.com/Revus/revus-issues/issues/new?template=bug_report.yml)
-- [Request a feature](https://github.com/Revus/revus-issues/issues/new?template=feature_request.yml)
-- [Suggest an improvement](https://github.com/Revus/revus-issues/issues/new?template=improvement.yml)
-- [Ask for support](https://github.com/Revus/revus-issues/issues/new?template=support_request.yml)
+- [Report a bug](https://github.com/LeonSpors/revus-issues/issues/new?template=bug_report.yml)
+- [Request a feature](https://github.com/LeonSpors/revus-issues/issues/new?template=feature_request.yml)
+- [Suggest an improvement](https://github.com/LeonSpors/revus-issues/issues/new?template=improvement.yml)
+- [Ask for support](https://github.com/LeonSpors/revus-issues/issues/new?template=support_request.yml)
 
 ## Writing a useful issue
 
@@ -56,8 +55,6 @@ The recommended label structure is documented in [docs/issue-guidelines.md](docs
 - [Contributing guidelines](.github/CONTRIBUTING.md)
 - [Support guide](.github/SUPPORT.md)
 - [Issue guidelines](docs/issue-guidelines.md)
-- [Task tracker](TASKS.md)
-- [Implementation history](HISTORY.md)
 
 ## License
 

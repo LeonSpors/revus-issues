@@ -4,10 +4,10 @@ Use this repository for questions and feedback about using Revus. Please search 
 
 ## Where to ask
 
-- **General questions:** Use [GitHub Discussions](https://github.com/Revus/revus-issues/discussions) when discussions are enabled, or use the [support request form](https://github.com/Revus/revus-issues/issues/new?template=support_request.yml).
-- **Bug reports:** Use the [bug report form](https://github.com/Revus/revus-issues/issues/new?template=bug_report.yml) and include reproducible steps.
-- **Feature requests:** Use the [feature request form](https://github.com/Revus/revus-issues/issues/new?template=feature_request.yml).
-- **Improvements:** Use the [improvement form](https://github.com/Revus/revus-issues/issues/new?template=improvement.yml) for changes to an existing workflow, interface, document, accessibility experience, or performance characteristic.
+- **General questions:** Use [GitHub Discussions](https://github.com/LeonSpors/revus-issues/discussions) when discussions are enabled, or use the [support request form](https://github.com/LeonSpors/revus-issues/issues/new?template=support_request.yml).
+- **Bug reports:** Use the [bug report form](https://github.com/LeonSpors/revus-issues/issues/new?template=bug_report.yml) and include reproducible steps.
+- **Feature requests:** Use the [feature request form](https://github.com/LeonSpors/revus-issues/issues/new?template=feature_request.yml).
+- **Improvements:** Use the [improvement form](https://github.com/LeonSpors/revus-issues/issues/new?template=improvement.yml) for changes to an existing workflow, interface, document, accessibility experience, or performance characteristic.
 - **Security vulnerabilities:** Follow [SECURITY.md](../SECURITY.md). Do not report vulnerabilities through public issues or discussions.
 
 ## What to include

@@ -4,7 +4,7 @@
 
 Do not report security vulnerabilities through public GitHub Issues, pull requests, or discussions. Public disclosure can expose users before a report can be assessed.
 
-Send a private report to [security@revus.org](mailto:security@revus.org). This address is a placeholder until the final security contact is confirmed.
+Send a private report to [security@revus.org](mailto:security@revus.org).
 
 Please include, when available:
 
