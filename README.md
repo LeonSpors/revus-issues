@@ -41,7 +41,7 @@ Do not report security vulnerabilities through public GitHub Issues. Follow the 
 
 ## Support and community expectations
 
-Start with [SUPPORT.md](SUPPORT.md) for guidance on where to ask questions and what information to include. Please keep discussions respectful, specific, and constructive. The [Code of Conduct](CODE_OF_CONDUCT.md) applies to this repository and its community spaces.
+Start with [SUPPORT.md](.github/SUPPORT.md) for guidance on where to ask questions and what information to include. Please keep discussions respectful, specific, and constructive. The [Code of Conduct](CODE_OF_CONDUCT.md) applies to this repository and its community spaces.
 
 ## Project status
 
